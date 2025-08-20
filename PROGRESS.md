@@ -1,14 +1,14 @@
 ## Features & Progress
 ⬜ Pending → ⚡ In Progress → ✅ Done
 
-commands:
-npm run dev
-node server.js
+commands:<br>
+npm run dev<br>
+node server.js<br>
 psql -h localhost -U tracker_user -d tasktracker -p 5433
 
 ### 1. User Authentication
 | Feature / Sub-task                       | Status     | Completion Date |
-|---------------------------------------- -|------------|-----------------|
+|-----------------------------------------|------------|-----------------|
 | User signup/login                        | ⬜ Pending |                 |
 | - Validate email format                  | ⬜ Pending |                 |
 | - Password hashing                       | ⬜ Pending |                 |
@@ -31,7 +31,7 @@ psql -h localhost -U tracker_user -d tasktracker -p 5433
 
 ### 3. Daily Schedule / Time Tracking
 | Feature / Sub-task                       | Status     | Completion Date |
-|--------------------------------------- --|------------|-----------------|
+|-----------------------------------------|------------|-----------------|
 | Drag-and-drop tasks into time slots      | ⬜ Pending |                 |
 | Manual start/stop timer for tasks        | ⬜ Pending |                 |
 | - Create `TimeLogs` table in database    | ⬜ Pending |                 |
@@ -48,7 +48,7 @@ psql -h localhost -U tracker_user -d tasktracker -p 5433
 
 ### 5. Frontend & Backend Integration
 | Feature / Sub-task                       | Status     | Completion Date |
-|-------------------------------------- ---|------------|-----------------|
+|-----------------------------------------|------------|-----------------|
 | Connect React frontend to Express API    | ⬜ Pending |                 |
 | Secure API routes with JWT auth          | ⬜ Pending |                 |
 | - Implement CRUD API endpoints.          | ⬜ Pending |                 |
